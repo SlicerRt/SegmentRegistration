@@ -97,7 +97,7 @@ class ProstateMRIUSContourPropagationWidget(ScriptedLoadableModuleWidget):
     # US prostate segment name combobox
     self.usProstateSegmentNameCombobox = qt.QComboBox()
     self.registrationCollapsibleButtonLayout.addRow('US prostate segment: ', self.usProstateSegmentNameCombobox)
-    self.usProstateSegmentNameCombobox.connect('currentIndexChanged(QString)', self.onUSProstateSegmentSelectionChanged)
+    self.usProstateSegmentNameCombobox.connect('currentTextChanged(QString)', self.onUSProstateSegmentSelectionChanged)
     self.usProstateSegmentNameCombobox.enabled = False
 
     # MRI patient item combobox
@@ -135,7 +135,7 @@ class ProstateMRIUSContourPropagationWidget(ScriptedLoadableModuleWidget):
     # MRI prostate segment name combobox
     self.mrProstateSegmentNameCombobox = qt.QComboBox()
     self.registrationCollapsibleButtonLayout.addRow('MRI prostate segment: ', self.mrProstateSegmentNameCombobox)
-    self.mrProstateSegmentNameCombobox.connect('currentIndexChanged(QString)', self.onMRProstateSegmentSelectionChanged)
+    self.mrProstateSegmentNameCombobox.connect('currentTextChanged(QString)', self.onMRProstateSegmentSelectionChanged)
     self.mrProstateSegmentNameCombobox.enabled = False
 
     self.keepIntermediateNodesCheckBox = qt.QCheckBox()

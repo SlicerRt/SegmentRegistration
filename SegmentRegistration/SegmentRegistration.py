@@ -80,7 +80,7 @@ class SegmentRegistrationWidget(ScriptedLoadableModuleWidget):
     # Fixed segment name combobox
     self.fixedSegmentNameCombobox = qt.QComboBox()
     self.registrationCollapsibleButtonLayout.addRow('Fixed segment: ', self.fixedSegmentNameCombobox)
-    self.fixedSegmentNameCombobox.connect('currentIndexChanged(QString)', self.onFixedSegmentSelectionChanged)
+    self.fixedSegmentNameCombobox.connect('currentTextChanged(QString)', self.onFixedSegmentSelectionChanged)
     self.fixedSegmentNameCombobox.enabled = False
 
     # Moving volume node combobox
@@ -107,7 +107,7 @@ class SegmentRegistrationWidget(ScriptedLoadableModuleWidget):
     # Moving segment name combobox
     self.movingSegmentNameCombobox = qt.QComboBox()
     self.registrationCollapsibleButtonLayout.addRow('Moving segment: ', self.movingSegmentNameCombobox)
-    self.movingSegmentNameCombobox.connect('currentIndexChanged(QString)', self.onMovingSegmentSelectionChanged)
+    self.movingSegmentNameCombobox.connect('currentTextChanged(QString)', self.onMovingSegmentSelectionChanged)
     self.movingSegmentNameCombobox.enabled = False
 
     self.keepIntermediateNodesCheckBox = qt.QCheckBox()
